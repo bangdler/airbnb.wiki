@@ -1,7 +1,17 @@
-## 팀원 소개
-포키 : https://github.com/moonyerim2
+# 🥘 🍲 airbnb 프로젝트
 
-bangtae : https://github.com/bangdler
+## 팀원
 
-## 프로젝트 소개
-Airbnb 방식 숙소예약 서비스를 만들어 봅시다.
+| 이름     | GitHub                        |
+| -------- | ----------------------------- |
+| bangtae(FE) | https://github.com/bangdler      |
+| 포키(FE) | https://github.com/moonyerim2 |
+
+## Docs
+
+- [Git]()
+- [설계]()
+- [회의록]()
+
+## Pages
+- 배포 주소.
