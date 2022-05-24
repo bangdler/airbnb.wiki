@@ -11,7 +11,7 @@
 
 ## Docs
 
-- [Git]()
+- [Git](https://github.com/bangdler/airbnb/wiki/%08Git)
 - [설계]()
 - [회의록]()
 
