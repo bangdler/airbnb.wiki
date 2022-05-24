@@ -12,7 +12,7 @@
 ## Docs
 
 - [Git](https://github.com/bangdler/airbnb/wiki/%08Git)
-- [유져스토리](https://github.com/bangdler/airbnb/wiki/%EC%9C%A0%EC%A0%80%EC%8A%A4%ED%86%A0%EB%A6%AC)
+- [유저스토리](https://github.com/bangdler/airbnb/wiki/%EC%9C%A0%EC%A0%80%EC%8A%A4%ED%86%A0%EB%A6%AC)
 - [회의록]()
 
 ## Pages
